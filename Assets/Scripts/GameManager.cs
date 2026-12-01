@@ -21,6 +21,7 @@ public class GameManager : MonoBehaviour
     // Difficulty ( 0 -> 4 )
     public int difficulty;
 
+
     private void Start()
     {
         if (DifficultyTransfert.Instance != null)

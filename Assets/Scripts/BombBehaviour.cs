@@ -13,4 +13,11 @@ public class BombBehaviour : SliceableObject
         AudioSource.PlayClipAtPoint(sliceAudioClip, transform.position); 
         gm.LoseLife();
     }
+
+    public override void IsSliced(Vector3 hitPoint)
+    {
+        SpawnSliceEffect(hitPoint);
+        AudioSource.PlayClipAtPoint(sliceAudioClip, hitPoint);
+        gm.LoseLife();
+    }
 }

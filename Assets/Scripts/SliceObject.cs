@@ -15,11 +15,11 @@ public class SliceObject : MonoBehaviour
         if (hasHit)
         {
             GameObject target = hit.transform.gameObject;
-            Slice(target);
+            Slice(target, hit.point);
         }
     }
 
-    public void Slice(GameObject target)
+    public void Slice(GameObject target, Vector3 hitPoint)
     {
         Vector3 velocity = velocityEstimator.GetVelocityEstimate();
         Vector3 planeNormal = Vector3.Cross(endSlicePoint.position - startSlicePoint.position, velocity);
@@ -37,13 +37,8 @@ public class SliceObject : MonoBehaviour
 
             // Slice logic
             SliceableObject sliceableObject = target.GetComponent<SliceableObject>();
-
-            sliceableObject.IsSliced();
-
-            // Juice particles
-            GameObject sliceFx = sliceableObject.sliceEffect;
-            GameObject juice = Instantiate(sliceFx, upperHull.transform.position, Quaternion.identity);
-            Destroy(juice, 2f);
+            if (sliceableObject != null)
+                sliceableObject.IsSliced(hitPoint);
 
             // Destroy main fruit
             Destroy(target);
@@ -52,6 +47,12 @@ public class SliceObject : MonoBehaviour
             Destroy(upperHull, 2f);
             Destroy(lowerHull, 2f);
         }
+    }
+
+    public void Slice(GameObject target)
+    {
+        if (target != null)
+            Slice(target, target.transform.position);
     }
 
     public void SetupSlicedComponent(GameObject slicedObject)

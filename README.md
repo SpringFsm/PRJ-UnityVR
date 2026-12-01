@@ -1,6 +1,6 @@
 # Fruit Ninja VR
 
-### Projet Unity VR – Majeure T2IA 2025/2026  
+### Projet Unity VR – Majeure T2IA 2026/2027  
 **Auteurs :** Fabio Malta, Nicolas Porot, Matéo Biaut, Benjamin Joannard  
 **Technologies utilisées :** Unity 6, C#, EzySlice, XR Interaction Toolkit, Blender  
 
@@ -51,6 +51,14 @@ L’expérience est conçue pour fonctionner sur Meta Quest via OpenXR avec le X
 4. **Brancher le casque Meta Quest**
 5. **Se placer sur la scène principale : `Scenes/mainMenu.unity`**
 6. **Appuyer sur Play** pour tester dans l’éditeur ou via le casque
+
+### Ouverture du projet (TP multiplateforme, partie 1)
+
+- Version du projet : **Unity 6.4 (`6000.4.2f1`)** avec URP.
+- Scène de démarrage : `Assets/Scenes/MainMenu.unity`. Les scènes `MainMenu` et `PlayScene` sont incluses dans la configuration de build, dans cet ordre.
+- Dans le menu, tranchez le fruit d’une difficulté pour démarrer. En jeu, les sabres sont attachés aux contrôleurs suivis ; tranchez les projectiles avec un mouvement de sabre.
+- Pour l’éditeur, installez Android Build Support (SDK/NDK) et lancez le projet avec le runtime OpenXR du PC ou un casque configuré. Pour Quest autonome, construisez un APK ARM64 puis installez-le sur le casque.
+- Les paramètres, changements effectués et contrôles restant à réaliser sont consignés dans [`Documentation/TP_Part1_EtatProjet.md`](Documentation/TP_Part1_EtatProjet.md).
 
 ---
 

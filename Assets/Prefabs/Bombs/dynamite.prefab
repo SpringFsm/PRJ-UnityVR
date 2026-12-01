@@ -153,4 +153,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   sliceEffect: {fileID: 8738173072865485684, guid: 2a2c334646cbed24bb9f621ece35c743, type: 3}
+  sliceEffectPCVR: {fileID: 8738173072865485684, guid: 402df75262e442b9bf87c15abeec4a2c, type: 3}
+  sliceEffectQuest: {fileID: 8738173072865485684, guid: 3f3e49c9e135407db1e10e365c65321e, type: 3}
   sliceAudioClip: {fileID: 8300000, guid: d36d830373337e9428ed88e5e09c9e6d, type: 3}
